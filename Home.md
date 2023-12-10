@@ -12,5 +12,34 @@ FIRST STEP:node install:
 
 ![Screenshot 2023-12-10 084125](https://github.com/madhan-200/7376222IT184/assets/147895138/de6430d8-3396-4051-94a0-462f7650b0c6)
 
+4.1.npm install -g @angular:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/dcb36e16-42f6-41e7-a84e-c869249f0872)
+
+
+4.2.cd 7376222IT184:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/c9226f1d-ffb8-462f-a262-48677837e7c0)
+
+4.3.ng serve:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/08ce9ec7-db46-45f1-af63-f4293566ee18)
+
+4.3.output: 
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/618b9612-964b-4c0f-99a3-7b61bcdafd38)
+
+5.package inizalation(npm init) and npm install express -- save:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/1011934c-d756-4231-a26d-4b052ae98909)
+
+6.node index.js:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/99126d29-5d1a-4c1f-8c97-51179d617998)
+
+
+
+
+
 
 
