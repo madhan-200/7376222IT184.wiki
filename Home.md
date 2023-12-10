@@ -36,6 +36,9 @@ FIRST STEP:node install:
 6.node index.js:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/99126d29-5d1a-4c1f-8c97-51179d617998)
+7.Assignment:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/886732ae-e088-4223-a480-6d25e30799bc)
+
 
 
 
