@@ -66,6 +66,12 @@ FIRST STEP:node install:
 6.CRUD is the acronym for CREATE, READ, UPDATE and DELETE.
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/eb2c491e-ca26-4c7e-b89e-a8c87c163774)
 
+7.Install Postman:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6c1d8338-4235-4673-990a-94e38d5f83bc)
+
+8.to Develop back-end code:
+
 
 
 
