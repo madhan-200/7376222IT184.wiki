@@ -59,7 +59,7 @@ FIRST STEP:node install:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6923bb28-9c86-483b-9dad-514bd620365e)
 
-5.
+5.reload and check the folder:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/c1fe9e12-9a26-4ceb-a6cf-ac222bd72db3)
 
