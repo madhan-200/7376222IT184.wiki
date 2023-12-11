@@ -51,6 +51,15 @@ FIRST STEP:node install:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/4f989bda-9e8a-439f-9893-ee25f359431d)
 
+2.
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/df7b42f4-6498-40ee-8ea5-2c63b12ecb63)
+
+4.db_creation collection:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6923bb28-9c86-483b-9dad-514bd620365e)
+
+
 
 
 
