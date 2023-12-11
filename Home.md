@@ -70,7 +70,22 @@ FIRST STEP:node install:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6c1d8338-4235-4673-990a-94e38d5f83bc)
 
-8.to Develop back-end code:
+8.to Develop back-end code:Create Node.js App:
+package install commend: mpm init:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/bf411b3c-89de-41f9-b71a-2f1fcea0fd03)
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/77e6a0a5-c64b-4ebb-99ea-4a463b2380db)
+
+9.npm install express mongoose cors --save:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/84a26423-e588-4074-8f85-2f5431fd3fa3)
+
+10.CREATE SERVER.JS:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/bfb1de7c-1b20-4d00-a83c-2cf05c2b25fb)
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/695cd5b4-bc2d-48fa-852b-0642292c7d02)
+
+11.
 
 
 
