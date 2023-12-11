@@ -1,3 +1,4 @@
+10/12/2023
 Welcome to the 7376222IT184 wiki!
 FIRST STEP:node install:
 1. node -v (node checkup)
@@ -29,7 +30,7 @@ FIRST STEP:node install:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/618b9612-964b-4c0f-99a3-7b61bcdafd38)
 
-5.package inizalation(npm init) and npm install express -- save:
+5. package inizalation (npm init) and npm install express -- save:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/1011934c-d756-4231-a26d-4b052ae98909)
 
@@ -44,6 +45,11 @@ FIRST STEP:node install:
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/37999760-bb32-48de-b768-62ee1747cc29)
 
+11/12/2023
+
+1.Install MongoDB:
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/4f989bda-9e8a-439f-9893-ee25f359431d)
 
 
 
