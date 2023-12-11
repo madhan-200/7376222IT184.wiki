@@ -106,6 +106,14 @@ output:
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6848f04b-69f1-4841-a5f6-1514e431f6ed)
 
 16.repo url:https://github.com/madhan-200/7376222IT184
+Steps:
+> git init
+>  git config --global user.name "madhan-200"
+>  git config --global user.email "rockmadhankumar@gmail.com"
+> git add .
+> git commit -m "Adding MeanStack files"
+>  git push -u origin main
+
 
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/a3db9a19-4136-4134-baff-710935adb346)
 
