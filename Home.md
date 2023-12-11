@@ -96,6 +96,13 @@ package install commend: mpm init:
 11.> Configure MongoDB database & Mongoose FOLDER AND FILE CREATE:
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6f0655c0-8e20-4dd3-ad94-9c50f0c403bf)
 
+12. Configure MongoDB database & Mongoose:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/fd12ec60-fbd8-4f11-907f-48c1e8d7ab5c)
+output:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/ed7918eb-dec0-4163-b1fc-7c02e3308ca1)
+
+
+
 
 
 
