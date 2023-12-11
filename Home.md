@@ -10,13 +10,8 @@
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/bea1e533-0817-4fba-9619-c2c968a646bb)
 
 3.Hello World,
-***
-Reg No, name
-***
- print:cd is recommended to open the 1_nodejs folder.
-***
+Reg No, name print :cd is recommended to open the 1_nodejs folder.
 next step: node index.js
-***
 Next, go to the browser and type something like localhost:3100, and finally get the output:
 
 ![Screenshot 2023-12-10 084125](https://github.com/madhan-200/7376222IT184/assets/147895138/de6430d8-3396-4051-94a0-462f7650b0c6)
@@ -100,6 +95,16 @@ package install commend: mpm init:
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/fd12ec60-fbd8-4f11-907f-48c1e8d7ab5c)
 output:
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/ed7918eb-dec0-4163-b1fc-7c02e3308ca1)
+
+13.postman(localhost setup):
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/d2a30f50-d7f4-49e9-9410-bd3c5d4ebe64)
+
+14.OUTPUT:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/acf77946-fa0e-42ee-ab04-e72ef7fb3e49)
+
+15.connecting Postman to mongoDB:
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6848f04b-69f1-4841-a5f6-1514e431f6ed)
+
 
 
 
