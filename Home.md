@@ -105,9 +105,10 @@ output:
 15.connecting Postman to mongoDB:
 ![image](https://github.com/madhan-200/7376222IT184/assets/147895138/6848f04b-69f1-4841-a5f6-1514e431f6ed)
 
-16.GIT PUSH:
-COMMENDS:
-git --version
+16.repo url:https://github.com/madhan-200/7376222IT184
+
+![image](https://github.com/madhan-200/7376222IT184/assets/147895138/a3db9a19-4136-4134-baff-710935adb346)
+
 
 
 
